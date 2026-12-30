@@ -21569,8 +21569,7 @@
         "dismiss": "확인"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "업데이트 수동 설치",
-        "body": "Orca를 종료한 다음 터미널에서 실행하세요.",
+        "body": "Orca를 종료한 다음 터미널에서 설치 명령을 실행하세요.",
         "bodyCommandUnavailable": "Orca를 종료한 다음 패키지를 설치하세요.",
         "copyCommand": "명령 복사",
         "showPackage": "패키지 표시",

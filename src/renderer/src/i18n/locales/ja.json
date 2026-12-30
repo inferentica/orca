@@ -21567,8 +21567,7 @@
         "dismiss": "了解"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "アップデートを手動でインストール",
-        "body": "Orca を終了してから、ターミナルでコマンドを実行してください。",
+        "body": "Orca を終了してから、ターミナルでインストールコマンドを実行してください。",
         "bodyCommandUnavailable": "Orca を終了してから、パッケージをインストールしてください。",
         "copyCommand": "コマンドをコピー",
         "showPackage": "パッケージを表示",

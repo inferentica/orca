@@ -24080,8 +24080,7 @@
         "partialCoverageTitle": "Algumas equipes podem ser deixadas de fora deste filtro. Abra Filtros para detalhes."
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "Instalar atualização manualmente",
-        "body": "Saia do Orca e execute o comando em um terminal.",
+        "body": "Saia do Orca e execute o comando de instalação em um terminal.",
         "bodyCommandUnavailable": "Saia do Orca e instale o pacote.",
         "copyCommand": "Copiar comando",
         "showPackage": "Mostrar pacote",

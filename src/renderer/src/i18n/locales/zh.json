@@ -21570,8 +21570,7 @@
         "dismiss": "知道了"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "手动安装更新",
-        "body": "请先退出 Orca，然后在终端中运行该命令。",
+        "body": "请先退出 Orca，然后在终端中运行安装命令。",
         "bodyCommandUnavailable": "请先退出 Orca，然后安装软件包。",
         "copyCommand": "复制命令",
         "showPackage": "显示软件包",

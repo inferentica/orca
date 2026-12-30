@@ -22717,8 +22717,7 @@
         "dismiss": "Verstanden"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "Update manuell installieren",
-        "body": "Orca beenden und den Befehl anschließend in einem Terminal ausführen.",
+        "body": "Orca beenden und den Installationsbefehl anschließend in einem Terminal ausführen.",
         "bodyCommandUnavailable": "Orca beenden und anschließend das Paket installieren.",
         "copyCommand": "Befehl kopieren",
         "showPackage": "Paket anzeigen",

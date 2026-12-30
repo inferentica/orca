@@ -22013,8 +22013,7 @@
         "dismiss": "Entendido"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "Instalar la actualización manualmente",
-        "body": "Sal de Orca y ejecuta el comando en un terminal.",
+        "body": "Sal de Orca y ejecuta el comando de instalación en un terminal.",
         "bodyCommandUnavailable": "Sal de Orca e instala el paquete.",
         "copyCommand": "Copiar comando",
         "showPackage": "Mostrar paquete",

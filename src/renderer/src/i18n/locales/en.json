@@ -22731,8 +22731,7 @@
         "dismiss": "Got it"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "Install update manually",
-        "body": "Quit Orca, then run it in a terminal.",
+        "body": "Quit Orca, then run the install command in a terminal.",
         "bodyCommandUnavailable": "Quit Orca, then install the package.",
         "copyCommand": "Copy command",
         "showPackage": "Show package",

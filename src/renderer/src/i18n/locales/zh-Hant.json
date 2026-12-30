@@ -22716,7 +22716,6 @@
         "dismiss": "知道了"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "手動安裝更新",
         "body": "請先結束 Orca，再於終端機中執行安裝命令。",
         "bodyCommandUnavailable": "請先結束 Orca，再安裝套件。",
         "copyCommand": "複製命令",

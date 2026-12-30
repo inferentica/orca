@@ -22512,8 +22512,7 @@
         "dismiss": "Compris"
       },
       "LinuxPackageInstallRecoveryCard": {
-        "title": "Installer la mise à jour manuellement",
-        "body": "Quittez Orca, puis exécutez la commande dans un terminal.",
+        "body": "Quittez Orca, puis exécutez la commande d’installation dans un terminal.",
         "bodyCommandUnavailable": "Quittez Orca, puis installez le paquet.",
         "copyCommand": "Copier la commande",
         "showPackage": "Afficher le paquet",
