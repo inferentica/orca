@@ -15,15 +15,16 @@ import { readIpcErrorDetail } from '@/runtime/errors/ipc-error'
 import type { AppStoreGet, AppStoreSet } from '../../types'
 
 function createUpdateRetryActions(set: AppStoreSet, get: AppStoreGet): Partial<UISlice> {
+  let installRequestPending = false
   return {
     updateInstallFailure: null,
-    updateInstallPending: null,
-    requestUpdateInstall: (downloadedVersion) => {
-      if (get().updateInstallPending) {
+    requestUpdateInstall: () => {
+      if (installRequestPending) {
         return
       }
+      installRequestPending = true
       const target = get().retainedUpdateTarget
-      set({ updateInstallFailure: null, updateInstallPending: { downloadedVersion } })
+      set({ updateInstallFailure: null })
       void requestUpdateRestart()
         .catch((error: unknown) => {
           if (target && get().retainedUpdateTarget === target) {
@@ -31,7 +32,7 @@ function createUpdateRetryActions(set: AppStoreSet, get: AppStoreGet): Partial<U
           }
         })
         .finally(() => {
-          set({ updateInstallPending: null })
+          installRequestPending = false
         })
     },
     updateRetryVersion: null,
@@ -212,11 +213,6 @@ export function createUiUpdateActions(set: AppStoreSet, get: AppStoreGet): Parti
         // Bringing a closed offer back lasts for this session; the saved dismissal stays.
         ...(collapsed ? {} : { dismissedUpdateVersion: null })
       }),
-    updateReassuranceSeen: false,
-    markUpdateReassuranceSeen: () => {
-      void window.api.ui.set({ updateReassuranceSeen: true }).catch(console.error)
-      set({ updateReassuranceSeen: true })
-    },
     seenMacosUpdateRequirement: null,
     markMacosUpdateRequirementSeen: (minimumMacosVersion) => {
       void window.api.ui
